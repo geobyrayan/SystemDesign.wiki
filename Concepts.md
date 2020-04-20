@@ -50,6 +50,8 @@ System architecture
   4. Virtual Machines
   5. Publisher-Subscriber over queue
   6. API gateway
+  7. web crawling
+  8. web scrapping
 Database
    1. Vertical vs Horizontal scaling - done
    2. SQL vs NoSql - done
